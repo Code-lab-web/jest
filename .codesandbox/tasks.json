@@ -1,0 +1,188 @@
+{
+  // These tasks will run in order when initializing your CodeSandbox project.
+  "setupTasks": [
+    {
+      "command": "yarn install",
+      "name": "Installing Dependencies"
+    }
+  ],
+
+  // These tasks can be run from CodeSandbox. Running one will open a log in the app.
+  "tasks": {
+    "build-clean": {
+      "name": "build-clean",
+      "command": "yarn build-clean",
+      "runAtStart": false
+    },
+    "build": {
+      "name": "build",
+      "command": "yarn build",
+      "runAtStart": false
+    },
+    "build:js": {
+      "name": "build:js",
+      "command": "yarn build:js",
+      "runAtStart": false
+    },
+    "build:ts": {
+      "name": "build:ts",
+      "command": "yarn build:ts",
+      "runAtStart": false
+    },
+    "bundle:ts": {
+      "name": "bundle:ts",
+      "command": "yarn bundle:ts",
+      "runAtStart": false
+    },
+    "check-changelog": {
+      "name": "check-changelog",
+      "command": "yarn check-changelog",
+      "runAtStart": false
+    },
+    "check-copyright-headers": {
+      "name": "check-copyright-headers",
+      "command": "yarn check-copyright-headers",
+      "runAtStart": false
+    },
+    "clean-all": {
+      "name": "clean-all",
+      "command": "yarn clean-all",
+      "runAtStart": false
+    },
+    "clean-e2e": {
+      "name": "clean-e2e",
+      "command": "yarn clean-e2e",
+      "runAtStart": false
+    },
+    "crowdin:upload": {
+      "name": "crowdin:upload",
+      "command": "yarn crowdin:upload",
+      "runAtStart": false
+    },
+    "crowdin:download": {
+      "name": "crowdin:download",
+      "command": "yarn crowdin:download",
+      "runAtStart": false
+    },
+    "jest": {
+      "name": "jest",
+      "command": "yarn jest",
+      "runAtStart": false
+    },
+    "jest-jasmine": {
+      "name": "jest-jasmine",
+      "command": "yarn jest-jasmine",
+      "runAtStart": false
+    },
+    "jest-jasmine-ci": {
+      "name": "jest-jasmine-ci",
+      "command": "yarn jest-jasmine-ci",
+      "runAtStart": false
+    },
+    "jest-coverage": {
+      "name": "jest-coverage",
+      "command": "yarn jest-coverage",
+      "runAtStart": false
+    },
+    "lint": {
+      "name": "lint",
+      "command": "yarn lint",
+      "runAtStart": false
+    },
+    "lint:prettier-script": {
+      "name": "lint:prettier-script",
+      "command": "yarn lint:prettier-script",
+      "runAtStart": false
+    },
+    "lint:prettier": {
+      "name": "lint:prettier",
+      "command": "yarn lint:prettier",
+      "runAtStart": false
+    },
+    "lint:prettier:ci": {
+      "name": "lint:prettier:ci",
+      "command": "yarn lint:prettier:ci",
+      "runAtStart": false
+    },
+    "lint-ts-files": {
+      "name": "lint-ts-files",
+      "command": "yarn lint-ts-files",
+      "runAtStart": false
+    },
+    "remove-examples": {
+      "name": "remove-examples",
+      "command": "yarn remove-examples",
+      "runAtStart": false
+    },
+    "test-ci-partial": {
+      "name": "test-ci-partial",
+      "command": "yarn test-ci-partial",
+      "runAtStart": false
+    },
+    "test-ci-partial:parallel": {
+      "name": "test-ci-partial:parallel",
+      "command": "yarn test-ci-partial:parallel",
+      "runAtStart": false
+    },
+    "test-leak": {
+      "name": "test-leak",
+      "command": "yarn test-leak",
+      "runAtStart": false
+    },
+    "test-ts": {
+      "name": "test-ts",
+      "command": "yarn test-ts",
+      "runAtStart": false
+    },
+    "test-types": {
+      "name": "test-types",
+      "command": "yarn test-types",
+      "runAtStart": false
+    },
+    "test-with-type-info": {
+      "name": "test-with-type-info",
+      "command": "yarn test-with-type-info",
+      "runAtStart": false
+    },
+    "test": {
+      "name": "test",
+      "command": "yarn test",
+      "runAtStart": false
+    },
+    "typecheck": {
+      "name": "typecheck",
+      "command": "yarn typecheck",
+      "runAtStart": false
+    },
+    "typecheck:examples": {
+      "name": "typecheck:examples",
+      "command": "yarn typecheck:examples",
+      "runAtStart": false
+    },
+    "typecheck:tests": {
+      "name": "typecheck:tests",
+      "command": "yarn typecheck:tests",
+      "runAtStart": false
+    },
+    "verify-old-ts": {
+      "name": "verify-old-ts",
+      "command": "yarn verify-old-ts",
+      "runAtStart": false
+    },
+    "verify-pnp": {
+      "name": "verify-pnp",
+      "command": "yarn verify-pnp",
+      "runAtStart": false
+    },
+    "watch": {
+      "name": "watch",
+      "command": "yarn watch",
+      "runAtStart": false
+    },
+    "watch:ts": {
+      "name": "watch:ts",
+      "command": "yarn watch:ts",
+      "runAtStart": false
+    }
+  }
+}
