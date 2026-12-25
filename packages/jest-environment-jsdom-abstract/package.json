@@ -22,7 +22,7 @@
     "@jest/environment": "workspace:*",
     "@jest/fake-timers": "workspace:*",
     "@jest/types": "workspace:*",
-    "@types/jsdom": "^21.1.7",
+    "@types/jsdom": "^28.0.2",
     "@types/node": "*",
     "jest-mock": "workspace:*",
     "jest-util": "workspace:*"
