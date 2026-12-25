@@ -5,7 +5,7 @@ __metadata:
   version: 6
   cacheKey: 8
 
-"@discordjs/builders@npm:^1.11.1":
+"@discordjs/builders@npm:^1.14.1":
   version: 1.16.0
   resolution: "@discordjs/builders@npm:1.16.0"
   dependencies:
@@ -34,7 +34,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/formatters@npm:^0.6.1, @discordjs/formatters@npm:^0.6.2":
+"@discordjs/formatters@npm:^0.6.2":
   version: 0.6.2
   resolution: "@discordjs/formatters@npm:0.6.2"
   dependencies:
@@ -43,7 +43,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/rest@npm:^2.5.0, @discordjs/rest@npm:^2.5.1":
+"@discordjs/rest@npm:^2.5.1, @discordjs/rest@npm:^2.6.2":
   version: 2.6.3
   resolution: "@discordjs/rest@npm:2.6.3"
   dependencies:
@@ -60,7 +60,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/util@npm:^1.1.0, @discordjs/util@npm:^1.1.1, @discordjs/util@npm:^1.2.0":
+"@discordjs/util@npm:^1.1.0, @discordjs/util@npm:^1.2.0":
   version: 1.2.0
   resolution: "@discordjs/util@npm:1.2.0"
   dependencies:
@@ -69,7 +69,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@discordjs/ws@npm:^1.2.2":
+"@discordjs/ws@npm:^1.2.3":
   version: 1.2.3
   resolution: "@discordjs/ws@npm:1.2.3"
   dependencies:
@@ -103,14 +103,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sapphire/snowflake@npm:3.5.3":
-  version: 3.5.3
-  resolution: "@sapphire/snowflake@npm:3.5.3"
-  checksum: 821add76877e2786ddb1b5cd3ee5de130610b82014972d91a99b4b7ce5475839b9a26f94de322f48a66f9ba2e2c578ffe46a60d06cbb9a36fd8fb96ef78be248
-  languageName: node
-  linkType: hard
-
-"@sapphire/snowflake@npm:^3.5.5":
+"@sapphire/snowflake@npm:3.5.5, @sapphire/snowflake@npm:^3.5.5":
   version: 3.5.5
   resolution: "@sapphire/snowflake@npm:3.5.5"
   checksum: 8f18a99fa2a9bcd7369851dd12abb337e4beaadeb294de50d638466690fe8d037a6e82628021ad5a971c75b6543501b20c72a859f9686ccabd0fd229fe45daed
@@ -142,31 +135,31 @@ __metadata:
   languageName: node
   linkType: hard
 
-"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.50, discord-api-types@npm:^0.38.64":
+"discord-api-types@npm:^0.38.1, discord-api-types@npm:^0.38.33, discord-api-types@npm:^0.38.49, discord-api-types@npm:^0.38.50, discord-api-types@npm:^0.38.64":
   version: 0.38.65
   resolution: "discord-api-types@npm:0.38.65"
   checksum: 6c238f56b0ee8a492418cffb865c17ee9823ffb8f4dab16852e9166ffdb4c79ba563bd96638ad86c66716117ea7734b821eca3eef86830965e472f379bc5975b
   languageName: node
   linkType: hard
 
-"discord.js@npm:14.19.0":
-  version: 14.19.0
-  resolution: "discord.js@npm:14.19.0"
+"discord.js@npm:14.27.0":
+  version: 14.27.0
+  resolution: "discord.js@npm:14.27.0"
   dependencies:
-    "@discordjs/builders": ^1.11.1
+    "@discordjs/builders": ^1.14.1
     "@discordjs/collection": 1.5.3
-    "@discordjs/formatters": ^0.6.1
-    "@discordjs/rest": ^2.5.0
-    "@discordjs/util": ^1.1.1
-    "@discordjs/ws": ^1.2.2
-    "@sapphire/snowflake": 3.5.3
-    discord-api-types: ^0.38.1
+    "@discordjs/formatters": ^0.6.2
+    "@discordjs/rest": ^2.6.2
+    "@discordjs/util": ^1.2.0
+    "@discordjs/ws": ^1.2.3
+    "@sapphire/snowflake": 3.5.5
+    discord-api-types: ^0.38.49
     fast-deep-equal: 3.1.3
     lodash.snakecase: 4.1.1
-    magic-bytes.js: ^1.10.0
+    magic-bytes.js: ^1.13.0
     tslib: ^2.6.3
-    undici: 6.21.1
-  checksum: 80470763fa8454b21c37197db0ea95aac98052b5eade02e6b7f5537bccc95cfd762e2f667e7150eecdc24ed2c03d835a4328624b11c42a17cb4666de2cf17d98
+    undici: ^6.27.0
+  checksum: b5a8355aa938e49cace715db190b249be38d137e6fbf9e2925a76f869d03baed580fd3d6dd68519bd819fca74f6bd0f7e2d6b8d640018f9317983f3802116243
   languageName: node
   linkType: hard
 
@@ -191,7 +184,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-bytes.js@npm:^1.10.0, magic-bytes.js@npm:^1.13.0":
+"magic-bytes.js@npm:^1.13.0":
   version: 1.14.2
   resolution: "magic-bytes.js@npm:1.14.2"
   checksum: 3ca13f597ffdc32380372493996c00ffd13c72f0269e27559ddbf42989c0de020ff5897b01f36f2dd830c6379f9c25ca636e2a2c561f4b44aab65841732d482e
@@ -202,7 +195,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
-    discord.js: 14.19.0
+    discord.js: 14.27.0
   languageName: unknown
   linkType: soft
 
@@ -224,13 +217,6 @@ __metadata:
   version: 8.9.0
   resolution: "undici-types@npm:8.9.0"
   checksum: 78c081bf592406e4bb8bbcbd6baa5c395b5998b9a6a22786e6df4bb5bc90a86aaaaa43a447b455d90589c8b5f36a5827942c20d5c7248efb66675feec1a7bb02
-  languageName: node
-  linkType: hard
-
-"undici@npm:6.21.1":
-  version: 6.21.1
-  resolution: "undici@npm:6.21.1"
-  checksum: 2efc52f77224754a2efa7cb6459829f3c93c8321d17e76f574a904b353783d95073b6116f5b15637c4845d98c9dc5a019b809cb9d63b3529267e7727c49f6996
   languageName: node
   linkType: hard
 
